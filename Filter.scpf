@@ -41,7 +41,7 @@
         <Expression>TRUE</Expression>
       </EventNotification>
       <FullTextCatalog version="1">
-        <Include>True</Include>
+        <Include>False</Include>
         <Expression>TRUE</Expression>
       </FullTextCatalog>
       <FullTextStoplist version="1">
@@ -105,8 +105,8 @@
         <Expression>TRUE</Expression>
       </ServiceBinding>
       <StoredProcedure version="1">
-        <Include>True</Include>
-        <Expression>TRUE</Expression>
+        <Include>False</Include>
+        <Expression>((@SCHEMA = 'dbo') AND (@NAME = 'uspSearchCandidateResumes'))</Expression>
       </StoredProcedure>
       <SymmetricKey version="1">
         <Include>True</Include>
